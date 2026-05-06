@@ -1,0 +1,6 @@
+theme: jekyll-theme-minimal
+title: OctoPrint and OctoDash Setup Guide
+description: Complete installation and setup guide for OctoPrint and OctoDash by Roberts Repair & 3D Printing Service
+show_downloads: true
+github:
+  is_project_page: false
